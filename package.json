@@ -1,0 +1,19 @@
+{
+  "name": "regalo-navidad",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/story.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/vt323": "^5.3.1",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}

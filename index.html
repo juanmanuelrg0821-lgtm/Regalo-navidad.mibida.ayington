@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d1030" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Regalo de navidad de mí para tu con mucho amor</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='3' y='6' width='10' height='8' fill='%23d63a3a'/%3E%3Crect x='7' y='6' width='2' height='8' fill='%23f5d04a'/%3E%3Crect x='2' y='4' width='12' height='3' fill='%23e85a5a'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div id="stage">
+      <div id="game"></div>
+
+      <div id="titlecard" class="hidden"><div class="kicker"></div><div class="big"></div></div>
+
+      <div id="dialog" class="hidden">
+        <canvas id="dlg-face" width="32" height="32"></canvas>
+        <div id="dlg-body">
+          <div id="dlg-name"></div>
+          <div id="dlg-text"></div>
+          <div id="dlg-choices"></div>
+        </div>
+        <div id="dlg-next">▼</div>
+      </div>
+
+      <div id="message" class="hidden"><div id="msg-text"></div><div id="msg-next">▼</div></div>
+
+      <div id="itembanner" class="hidden"><canvas id="item-icon" width="16" height="16"></canvas><div id="item-text"></div></div>
+
+      <div id="mainmenu" class="hidden">
+        <div class="mm-kicker">Un videojuego de Juan para Mariana</div>
+        <h1 id="mm-title"></h1>
+        <div class="mm-buttons">
+          <button id="btn-continue" class="pbtn hidden">Continuar</button>
+          <button id="btn-new" class="pbtn">Nueva partida</button>
+        </div>
+        <div class="mm-hint" id="mm-hint"></div>
+      </div>
+
+      <div id="newconfirm" class="hidden">
+        <div class="panel">
+          <p>Ya tienes una partida guardada. Si empiezas de nuevo se borrará el progreso.</p>
+          <button id="btn-new-yes" class="pbtn danger">Sí, empezar de nuevo</button>
+          <button id="btn-new-no" class="pbtn">Cancelar</button>
+        </div>
+      </div>
+
+      <div id="loading"><div class="lbl">Cargando…</div><div class="bar"><div id="loadfill"></div></div></div>
+
+      <div id="book" class="hidden">
+        <div id="book-head"></div>
+        <div id="book-grid"></div>
+        <div id="book-foot"></div>
+        <div id="memview" class="hidden">
+          <canvas id="mem-canvas" width="160" height="100"></canvas>
+          <div id="mem-title"></div>
+          <div id="mem-text"></div>
+          <button id="mem-ok" class="pbtn">Continuar</button>
+        </div>
+      </div>
+
+      <div id="hud" class="hidden">
+        <div id="gifts"></div>
+        <button id="menubtn" class="pbtn small" aria-label="Menú">☰</button>
+      </div>
+
+      <div id="pause" class="hidden">
+        <div class="panel">
+          <h2>Pausa</h2>
+          <label class="row">Volumen <input id="vol" type="range" min="0" max="100" value="80" /></label>
+          <button id="btn-mute" class="pbtn">Silenciar</button>
+          <button id="btn-title" class="pbtn">Ir al menú principal</button>
+          <button id="btn-reset" class="pbtn danger">Reiniciar partida</button>
+          <button id="btn-close" class="pbtn">Volver al juego</button>
+          <div id="confirm" class="hidden">
+            <p>¿Seguro? Se borrará todo el progreso y tendrás que empezar desde el principio.</p>
+            <button id="btn-yes" class="pbtn danger">Sí, borrar</button>
+            <button id="btn-no" class="pbtn">No, cancelar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <div id="joy"><div id="knob"></div></div>
+      <button id="abtn" aria-label="Interactuar">A</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
